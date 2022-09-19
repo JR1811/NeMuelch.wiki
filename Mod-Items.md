@@ -14,6 +14,7 @@
 
 ## Cane items
 
+* Cane Station (for custom cane crafting)
 * Pest cane
 * Arkadus cane
 * Gladius cane
