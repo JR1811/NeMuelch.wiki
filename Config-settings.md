@@ -9,7 +9,7 @@
 
 This feature changes basic Minecraft functionality. For safety reasons you will have to activate it in the NeMuelch config JSON file.
 
-* **useCustomBedRespawnLocation**: enable the custom bed respawn location [true / false]
-* **respawnLocationX**: the custom bed respawn location coordinates X [value]
-* **respawnLocationY**: the custom bed respawn location coordinates Y [value]
-* **respawnLocationZ**: the custom bed respawn location coordinates Z [value]
+* `useCustomBedRespawnLocation`: enable the custom bed respawn location *[true / false]*
+* `respawnLocationX`: the custom bed respawn location coordinates X *[value]*
+* `respawnLocationY`: the custom bed respawn location coordinates Y *[value]*
+* `respawnLocationZ`: the custom bed respawn location coordinates Z *[value]*
