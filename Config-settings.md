@@ -1,3 +1,5 @@
+# Custom bed repsawn location functionality
+
 This feature changes basic Minecraft functionality. For safety reasons you will have to activate it in the NeMuelch config JSON file.
 
 1. run your minecraft with the NeMuelch mod once to automatically generate the config JSON file
