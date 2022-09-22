@@ -1,4 +1,4 @@
-Tags are used to categorize ingame content like blocks or items. If you are still not sure what they are, you most likely have used them ingame already. A crafting bench can be crafted with any type of wooden planks after all. Not only Mod creators but also Modpack or Datapack creators can use them to further customize the ingame experiance.
+Tags are used to categorize ingame content like blocks, items, fluids, biomes and more. If you are still not sure what they are, you most likely have used them ingame already. A crafting bench can be crafted with any type of wooden planks after all. Not only Mod creators but also Modpack or Datapack creators can use them to further customize the ingame experiance.
 
 # NeMuelch Mod Tags
 
