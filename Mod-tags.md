@@ -7,7 +7,7 @@
 #### Heat Blocks
 
 * **adress**: `data/c/tags/blocks/heat_emitting_blocks`
-* **function**: define blocks which heat up the Cane station
+* **function**: define blocks which heat up the Cane station from below
 
 ## Items
 
@@ -19,7 +19,7 @@
 #### Canes
 
 * **adress**: `data/c/tags/items/pestcanes`
-* **function**: groups all canes and is used in the Cane station to validate the input cane.
+* **function**: groups all canes and is used in the Cane station to validate the input cane
 
 #### Cane upgrade materials
 
