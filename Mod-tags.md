@@ -7,7 +7,7 @@
 #### Heat Blocks
 
 * **adress**: `data/c/tags/blocks/heat_emitting_blocks`
-* **function**: define blocks which heat up the Cane station from below
+* **function**: defines blocks which heat up the Cane station from below
 
 ## Items
 
