@@ -6,7 +6,7 @@ The muelch items all have very unintuitive recipes for a reason. They are only "
 ### Cane item and Cane Station
 The cane items are all based on the base cane, _**Pestcane**_. You can craft this in the normal crafting bench. If you want to upgrade your cane to a different version you will need the cane station first, which is also craftable with the normal crafting bench. Using this station you can add metals and other resources to craft new canes or charge your old one. In addition the station needs a heat source below it for as long as it is in the middle of the crafting process.
 
-The heat source can be a lit furnace in your early game but you can also use blocks like magma block or obsidian block for a more permanent heat source. Some of the heat blocks are allready defined in the mod tags but you can also add your own block IDs to the `heat_emitting_blocks` [tag](https://minecraft.fandom.com/wiki/Tag).
+The heat source can be a lit furnace in your early game but you can also use blocks like magma block or obsidian block for a more permanent heat source. Some of the heat blocks are allready defined in the mod tags but you can also add your own [block IDs](https://minecraft.fandom.com/wiki/Tag#Blocks) to the `heat_emitting_blocks` [tag](https://minecraft.fandom.com/wiki/Tag).
 
 ### Admin tool item
 Admin tools are not supposed to be used in survival and because of that they have no crafting recipe avaible.
