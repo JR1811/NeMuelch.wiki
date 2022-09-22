@@ -1,0 +1,1 @@
+_NeMuelch Minecraft Fabric Mod is created by [ShiroJR](https://twitter.com/ShiroJR1811)_ unless otherwise noted.
