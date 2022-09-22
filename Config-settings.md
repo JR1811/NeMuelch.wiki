@@ -5,6 +5,7 @@
 
 # Custom bed repsawn location functionality
 
+This option enables custom respawn location coordinates when you have set your respawn location with a bed. Instead of respawning you next to your bed it will respawn you to the coordinates which are defined in the config.
 This feature changes basic Minecraft functionality. For safety reasons you will have to activate it in the NeMuelch config JSON file.
 
 * `useCustomBedRespawnLocation`: enable the custom bed respawn location *[true / false]*
