@@ -1,6 +1,7 @@
 # Generating and working with NeMuelch's Config JSON file:
 1. run your Minecraft with the NeMuelch mod once to automaticaly generate the config JSON file
 2. restart your Minecraft client if you have made any changes to the config to apply the changes to your game
+3. if you want to reset the config file just delete the config from your folder and repeat the steps above
 
 
 # Custom bed repsawn location functionality
