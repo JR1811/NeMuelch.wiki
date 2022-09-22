@@ -18,7 +18,7 @@ Admin tool items are for helping admin teams restocking dungeons manually or tra
 
 ## Cane items
 
-Canes are player related content. They have all been created in BlockBench and Asprite. Their Models and Textures are all made by ShiroJR and have custom rendering which is done with using GeckoLib.
+Canes are player related content. They have all been created using [Blockbench](https://www.blockbench.net/) and [Asprite](https://www.aseprite.org/). Their models and textures are all made by ShiroJR and their custom rendering is done with using [GeckoLib](https://geckolib.com/).
 (Thank you Pesti for asking for canes! I love working on them 😄)
 
 * Cane Station (for custom cane crafting)
