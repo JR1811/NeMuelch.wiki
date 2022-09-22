@@ -1,0 +1,27 @@
+Tags are used to categorize ingame content like blocks or items. Not only Mod creators but also Modpack or Datapack creators can use them to further customize the ingame experiance.
+
+# NeMuelch Mod Tags
+
+## Blocks
+
+#### Heat Blocks
+
+* **adress**: `data/c/tags/blocks/heat_emitting_blocks`
+* **function**: define blocks which heat up the Cane station
+
+## Items
+
+#### NeMuelch drinks
+
+* **adress**: `data/c/tags/items/nemuelch_drinks`
+* **function**: currently only groups the "easter egg" milk items
+
+#### Canes
+
+* **adress**: `data/c/tags/items/pestcanes`
+* **function**: groups all canes and is used in the Cane station to validate the input cane.
+
+#### Cane upgrade materials
+
+* **adress**: `data/c/tags/items/pestcane_upgrade_material`` 
+* **function**: define upgrade material which can be used in the Cane station
