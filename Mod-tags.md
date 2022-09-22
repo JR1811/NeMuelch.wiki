@@ -19,9 +19,9 @@
 #### Canes
 
 * **adress**: `data/c/tags/items/pestcanes`
-* **function**: groups all canes and is used in the Cane station to validate the input cane
+* **function**: groups all canes and is used in the Cane station to validate the special crafting recipes
 
 #### Cane upgrade materials
 
 * **adress**: `data/c/tags/items/pestcane_upgrade_material`` 
-* **function**: define upgrade material which can be used in the Cane station
+* **function**: groups all upgrade materials for canes and is used in the Cane station to validate the special crafting recipes
