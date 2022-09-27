@@ -8,6 +8,9 @@ The cane items are all based on the base cane, _**Pestcane**_. You can craft thi
 
 The heat source can be a lit furnace in your early game but you can also use blocks like magma block or obsidian block for a more permanent heat source. Some of the heat blocks are allready defined in the mod tags but you can also add your own [block IDs](https://minecraft.fandom.com/wiki/Tag#Blocks) to the ["heat emitting blocks" tag](https://github.com/JR1811/NeMuelch-1.18/wiki/Mod-tags).
 
+### Glove item
+They all have a somewhat intuitive recipe. It shouldn't be too hard to figure it out 😉
+
 ### Admin tool item
 Admin tools are not supposed to be used in survival and because of that they have no crafting recipe avaible.
 
