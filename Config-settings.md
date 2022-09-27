@@ -16,3 +16,7 @@ This feature changes basic Minecraft functionality. For safety reasons you will 
 * `respawnLocationX`: the custom bed respawn location coordinates X *[value]*
 * `respawnLocationY`: the custom bed respawn location coordinates Y *[value]*
 * `respawnLocationZ`: the custom bed respawn location coordinates Z *[value]*
+
+# Beacon beam functionallity
+
+* `beamIgnoresSolidBlocks`: beacon beams won't get obstructed by solid blocks *[true/false]*
