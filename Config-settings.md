@@ -19,4 +19,6 @@ This feature changes basic Minecraft functionality. For safety reasons you will 
 
 # Beacon beam functionallity
 
+This feature changes basic Minecraft functionality. For safety reasons you will have to activate it in the NeMuelch config JSON file.
+
 * `beamIgnoresSolidBlocks`: beacon beams won't get obstructed by solid blocks *[true/false]*
