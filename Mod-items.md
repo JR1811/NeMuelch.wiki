@@ -26,3 +26,11 @@ Canes are player related content. They have all been created using [Blockbench](
 * Pest cane
 * Arkadus cane
 * Gladius cane
+
+## Glove items
+
+Gloves are player related content. They have all been created using [Blockbench](https://www.blockbench.net/) and [Asprite](https://www.aseprite.org/). Their models and textures are all made by ShiroJR and their custom rendering is done with using [GeckoLib](https://geckolib.com/).
+
+(Thank you Gigas for asking for mock batttle gloves! I love working on them 😄)
+
+* Training Glove
