@@ -23,5 +23,5 @@
 
 #### Cane upgrade materials
 
-* **adress**: `data/c/tags/items/pestcane_upgrade_material`` 
+* **adress**: `data/c/tags/items/pestcane_upgrade_material`
 * **function**: groups all upgrade materials for canes and is used in the Cane station to validate the special crafting recipes
