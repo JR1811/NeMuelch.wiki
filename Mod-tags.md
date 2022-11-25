@@ -25,3 +25,8 @@
 
 * **adress**: `data/c/tags/items/pestcane_upgrade_material`
 * **function**: groups all upgrade materials for canes and is used in the Cane station to validate the special crafting recipes
+
+#### Arkadus cane projectiles
+
+* **adress**: `data/c/tags/items/arkaduscane_projectile`
+* **function**: groups all usable projectile items for the Arkadus cane's reloading
