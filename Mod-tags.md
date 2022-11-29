@@ -30,3 +30,8 @@
 
 * **adress**: `data/c/tags/items/arkaduscane_projectile`
 * **function**: groups all usable projectile items for the Arkadus cane's reloading
+
+#### Blocks for ignitable sticks
+
+* **adress**: `data/c/tags/blocks/torch_igniting_blocks`
+* **function**: groups all blocks which can ignite sticks
