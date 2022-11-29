@@ -17,8 +17,38 @@ This feature changes basic Minecraft functionality. For safety reasons you will 
 * `respawnLocationY`: the custom bed respawn location coordinates Y *[value]*
 * `respawnLocationZ`: the custom bed respawn location coordinates Z *[value]*
 
-# Beacon beam functionallity
+# Vanilla behavior changes (aka. Mixins)
 
-This feature changes basic Minecraft functionality. For safety reasons you will have to activate it in the NeMuelch config JSON file.
+Those features change basic Minecraft functionality. For safety reasons you will have to activate them in the NeMuelch config JSON file.
 
 * `beamIgnoresSolidBlocks`: beacon beams won't get obstructed by solid blocks *[true/false]*
+* `blockJockeySpawnOnInitialize`: block spawning of Chicken Jockey entity *[true/false]*
+* `fertilizableNetherWarts`: bonemeal can be used to let netherwarts grow faster *[true/false]*
+* `ignitableSticks`: sticks can interact with igniting blocks to get torches *[true/false]*
+
+# Balancing features
+
+You may want to tweak some NeMuelch content values. Use these config entries for quick balancing.
+
+#### Entity values
+* onionEntityEnvironmentalDamage
+* onionEntityMaxHealth
+* onionEntityMovSpeed
+* onionEntityFollowRange
+* onionEntityExplosionRadius
+* onionEntityEffectRadius
+* onionWandDurability
+* onionEntitySummonableAmountMin
+* onionEntitySummonableAmountMax
+
+#### Block values
+* bellVolume
+* bellPitch
+
+#### Item values
+* gladiusBladeAttackDamage
+* gladiusBladeAttackSpeed
+* trainingGloveAttackSpeed
+* trainingGloveMaxHits
+* ominousHartVolume
+* ominousHartPitch
