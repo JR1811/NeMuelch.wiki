@@ -9,6 +9,11 @@
 * **adress**: `data/c/tags/blocks/heat_emitting_blocks`
 * **function**: defines blocks which heat up the Cane station from below
 
+#### Blocks for ignitable sticks
+
+* **adress**: `data/c/tags/blocks/torch_igniting_blocks`
+* **function**: groups all blocks which can ignite sticks
+
 ## Items
 
 #### NeMuelch drinks
@@ -30,8 +35,3 @@
 
 * **adress**: `data/c/tags/items/arkaduscane_projectile`
 * **function**: groups all usable projectile items for the Arkadus cane's reloading
-
-#### Blocks for ignitable sticks
-
-* **adress**: `data/c/tags/blocks/torch_igniting_blocks`
-* **function**: groups all blocks which can ignite sticks
