@@ -50,5 +50,5 @@ You may want to tweak some NeMuelch content values. Use these config entries for
 * gladiusBladeAttackSpeed
 * trainingGloveAttackSpeed
 * trainingGloveMaxHits
-* ominousHartVolume
-* ominousHartPitch
+* ominousHeartVolume
+* ominousHeartPitch
