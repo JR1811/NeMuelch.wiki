@@ -6,32 +6,32 @@
 
 #### Heat Blocks
 
-* **adress**: `data/c/tags/blocks/heat_emitting_blocks`
+* **address**: `data/c/tags/blocks/heat_emitting_blocks`
 * **function**: defines blocks which heat up the Cane station from below
 
 #### Blocks for ignitable sticks
 
-* **adress**: `data/c/tags/blocks/torch_igniting_blocks`
+* **address**: `data/c/tags/blocks/torch_igniting_blocks`
 * **function**: groups all blocks which can ignite sticks
 
 ## Items
 
 #### NeMuelch drinks
 
-* **adress**: `data/c/tags/items/nemuelch_drinks`
+* **address**: `data/c/tags/items/nemuelch_drinks`
 * **function**: currently only groups the "easter egg" milk items
 
 #### Canes
 
-* **adress**: `data/c/tags/items/pestcanes`
+* **address**: `data/c/tags/items/pestcanes`
 * **function**: groups all canes and is used in the Cane station to validate the special crafting recipes
 
 #### Cane upgrade materials
 
-* **adress**: `data/c/tags/items/pestcane_upgrade_material`
+* **address**: `data/c/tags/items/pestcane_upgrade_material`
 * **function**: groups all upgrade materials for canes and is used in the Cane station to validate the special crafting recipes
 
 #### Arkadus cane projectiles
 
-* **adress**: `data/c/tags/items/arkaduscane_projectile`
+* **address**: `data/c/tags/items/arkaduscane_projectile`
 * **function**: groups all usable projectile items for the Arkadus cane's reloading
