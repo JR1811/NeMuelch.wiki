@@ -32,6 +32,6 @@ Canes are player related content. They have all been created using [Blockbench](
 
 Gloves are player related content. They have all been created using [Blockbench](https://www.blockbench.net/) and [Asprite](https://www.aseprite.org/). Their models and textures are all made by ShiroJR and their custom rendering is done with using [GeckoLib](https://geckolib.com/).
 
-(Thank you Gigas for asking for mock batttle gloves! I love working on them 😄)
+(Thank you Gigas for asking for mock battle gloves! I love working on them 😄)
 
 * Training Glove
