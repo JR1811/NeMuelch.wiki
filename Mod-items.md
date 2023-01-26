@@ -22,10 +22,11 @@ Canes are player related content. They have all been created using [Blockbench](
 
 (Thank you Pesti for asking for canes! I love working on them 😄)
 
-* Cane Station (for custom cane crafting)
+* Cane Station Block (Station for custom cane crafting)
 * Pest cane
 * Arkadus cane
 * Gladius cane
+* Radiatum Cane
 
 ## Glove items
 
