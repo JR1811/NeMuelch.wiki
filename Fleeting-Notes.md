@@ -17,4 +17,3 @@ This feature is currently used when a player leaves the world, which will leave 
 - `playerLeftNotes` toggles fleeting notes being left behind by leaving players
 - `playerLeftNoteDuration` duration of leaving players' fleeting notes
 - `playerLeftNoteHideName` only prints text, which tells that someone left this area, not who it was
-- ``
