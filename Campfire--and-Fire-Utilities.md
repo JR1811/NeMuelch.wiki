@@ -1,6 +1,6 @@
 # Campfire / Fire Utilities
 
-NeMuelch adds multiple new features around campfires and torches.
+NeMuelch adds multiple new features around campfires, candles, torches and fire in general.
 
 - Lit Campfires ignite sticks into torches
 - Torches ignite Campfires (check item tags for more items which can do that)
