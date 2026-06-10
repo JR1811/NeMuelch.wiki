@@ -4,9 +4,9 @@ In this Wiki you can find anything related to this mod which can cause confusion
 
 ---
 
-If you have any problems, ideas or improvements, work with the GitHub [Issues](https://github.com/JR1811/NeMuelch-1.18/issues) page or fork the repo and create a new [Pull request](https://github.com/JR1811/NeMuelch-1.18/pulls). Contributions are greatly appreciated!
+If you have any problems, ideas or improvements, work with the GitHub [Issues](https://github.com/JR1811/NeMuelch/issues) page or fork the repo and create a new [Pull request](https://github.com/JR1811/NeMuelch/pulls). Contributions are greatly appreciated!
 
 Official release pages of the NeMuelch mod are:
-- [GitHub](https://github.com/JR1811/NeMuelch-1.18/releases)
+- [GitHub](https://github.com/JR1811/NeMuelch/releases)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/nemuelch/files)
 - [Modrinth](https://modrinth.com/mod/nemuelch/versions)
