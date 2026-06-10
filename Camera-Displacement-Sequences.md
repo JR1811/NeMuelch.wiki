@@ -1,5 +1,3 @@
-# Camera Displacement Sequences
-
 NeMuelch adds ways to change the behaviour of a client player's camera.
 Multiple Displacements can be queued up in a Sequence to move and rotate cameras as needed.
 
