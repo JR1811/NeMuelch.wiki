@@ -1,6 +1,6 @@
 Welcome to ShiroJR's NeMuelch Fabric mod for Minecraft!
 
-In this Wiki you can find anything related to this mod which can cause confusion and needs further explanation. All the pages are avaible in the sidebar.
+In this Wiki you can find anything related to this mod which can cause confusion and needs further explanation. All the pages are avaible in the sidebar. (WiP)
 
 ---
 
