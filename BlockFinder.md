@@ -11,3 +11,7 @@ Additionally, the user can toggle the visualizer without removing the stored cri
 - `/nemuelch blockFinder print` shows all players with an active BlockFinder instance
 - `/nemuelch blockFinder radius` adjusts the range of the BlockFinder for that player
 - `/nemuelch blockFinder toggle` disables and enables the BlockFinder feature for the specified player
+
+# GameRules
+
+- `blockFinderInterval` to limit performance drawbacks, BlockFinder instances update their search results only in those specific tick interval durations. If a search result changed, a "pling" sound will be played
