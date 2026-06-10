@@ -11,3 +11,10 @@ This feature is currently used when a player leaves the world, which will leave 
   - `maxDeviationAngle` max crosshair angle to the note point in screen space, in which players can still see the note
   - `pos` location of the note
   - `lines` Text which the note will display. Use `|` to separate into multiple lines
+
+# GameRules
+
+- `playerLeftNotes` toggles fleeting notes being left behind by leaving players
+- `playerLeftNoteDuration` duration of leaving players' fleeting notes
+- `playerLeftNoteHideName` only prints text, which tells that someone left this area, not who it was
+- ``
