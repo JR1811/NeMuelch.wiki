@@ -96,9 +96,9 @@ It applies 2 HP damage every damage instance (compared to poison's and wither's 
 - `nemuelch:shielding_skin` Status Effect prevents damage from the `nemuelch:acid_burn` damage type
 - `acidClearsBeneficialStatusEffects` GameRule toggles the other Status Effect removal
 - `acidStatusEffectSpreadDistance` GameRule defines the max distance in which this Status Effect can spread. Setting it to `0` disables the spreading.
-- this Status Effect is also applied by jumping into fluids which are in the `nemuelch:acid` Fluid tag. This includes water, if it is located in an acidic atmosphere (Acidic Biomes, see `nemuelch:acidic` Biome tag)
-- this Status Effect is also applied if entities are in atmospheric acid zones for too long (Acidic Biomes, see `nemuelch:acidic` Biome tag)
-- this Status Effect is instantly removed if entities are in clean water (water in non-acidic biomes)
-- this Status Effect is instantly removed if entities consume items like a default water potion or items which are in the `nemuelch:clears_acid_on_consumption` item tag
+- This Status Effect is also applied by jumping into fluids which are in the `nemuelch:acid` Fluid tag. This includes water, if it is located in an acidic atmosphere (Acidic Biomes, see `nemuelch:acidic` Biome tag)
+- This Status Effect is also applied if entities are in atmospheric acid zones for too long (Acidic Biomes, see `nemuelch:acidic` Biome tag)
+- This Status Effect is instantly removed if entities are in clean water (water in non-acidic biomes)
+- This Status Effect is instantly removed if entities consume items like a default water potion or items which are in the `nemuelch:clears_acid_on_consumption` item tag
 - `nemuelch:acid_burning`, `nemuelch:strong_acid_burning` and `nemuelch:long_acid_burning` potions with their variants (potion, splash potion, lingering potion) have been created. Using a glass bottle on water which is located in an atmospheric biome results in a `nemuelch:acid_burning` potion instead of the default `minecraft:water` potion.
-
+- entities which are in the `nemuelch:acid_immune` Entity Type Tag ignore this Status Effect
