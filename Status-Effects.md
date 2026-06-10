@@ -18,4 +18,33 @@ Violently punches the target around without a noticeable cause. The amplifier de
 
 ## Related Items
 
-- `Call Of Agony` applies this effect to targets around them with a chance of rhoughly 25%.
+- `Call Of Agony` applies this effect to targets around them with a chance of ~ 25%
+
+# Levitating Absolution
+
+ID: `nemuelch:levitating_absolution`
+
+Let's user slowly drift upwards, while applying the `nemuelch:shielding_skin` StatusEffect on themselves. After the conclusion, the upwards draft will stop, and the user will get `minecraft:slow_falling` applied for a safe landing
+
+## Related Items
+
+- `Call Of Agony` applies this effect to user in addition to `minecraft:wither`
+
+# Stuck
+
+ID: `nemuelch:stuck`
+
+Prevents players from walking and moving their heads. This also displays an information text on top of the target's hotbar to avoid confusion.
+
+This also serves as a base for the `nemuelch:slimed` Status Effect, without an overlay on the HUD.
+
+# Slimed
+
+ID: `nemuelch:slimed`
+
+Prevents players from walking and moving their heads. This also displays an information text on top of the target's hotbar to avoid confusion. This Status Effect is the same as `nemuelch:stuck` but adds a "slimy" overlay to the target's HUD
+
+# Related Items / Entities
+
+- `minecraft:slime_ball` now throws a new `nemuelch:slime_item` entity, which applies this effect on a player hit. If it hit another entity instead, it will only apply `minecraft:slowness`
+- `nemuelch:soap` items can apply soap coating to armor pieces. Instead of players getting slimed, it will first decrease the "soap charges" before it can apply the Status Effect
