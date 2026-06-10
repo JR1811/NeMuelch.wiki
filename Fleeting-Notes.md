@@ -6,7 +6,7 @@ This feature is currently used when a player leaves the world, which will leave 
 
 - `/nemuelch fleetingNote ...` manages fleeting notes
 - `/nemuelch fleetingNote create` creates a new fleeting note.
-  - `time` duration in ticks until it will be removed
+  - `duration` duration in ticks until it will be removed
   - `distance` max distance, in which players can still see the note
   - `maxDeviationAngle` max crosshair distance to the note point in screen space, in which players can still see the note
   - `pos` location of the note
