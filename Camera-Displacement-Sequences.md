@@ -1,7 +1,7 @@
 NeMuelch adds ways to change the behaviour of a client player's camera.
 Multiple Displacements can be queued up in a Sequence to move and rotate cameras as needed.
 
-## Commands
+# Commands
 
 - `/nemuelch shake sequence` creates and manages a full sequence (multiple displacements). The Identifier (`namespace:example_name`) is used to identify and use the created sequence later on
 - `/nemuelch shake sequence edit <your:example> addDisplacement` is used to add new displacement points to already registered sequences. You can add multiple displacements to a single sequence, it will not reset the camera inbetween them, but use the destination of the previous displacement as the start of the next one
@@ -13,7 +13,7 @@ Multiple Displacements can be queued up in a Sequence to move and rotate cameras
 - `/nemuelch shake apply` runs and stops registered sequences for target players
 - `/nemuelch shake item` creates a new admin tool item where you bind a registered sequence to run it upon item interaction
 
-## Example
+# Example
 
 1. `/nemuelch shake sequence register example:sequence`
 2. `/nemuelch shake sequence edit example:sequence addDisplacement 50 10 overshoot_bounce 0 40 0 0 0.5 0`
