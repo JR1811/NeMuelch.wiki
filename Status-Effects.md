@@ -89,7 +89,7 @@ A Status Effect, similar to `minecraft:poison` and ``minecraft:wither``, which c
 
 It applies 2 HP damage every damage instance (compared to poison's and wither's 1HP) and speeds up the damage instance intervals with increasing amplifier.
 
-# Related
+## Related
 
 - `nemuelch:acid_burn` is a new Damage Type for this Status Effect, making magic protection and other things not a viable counter option
 - `nemuelch:shielding_skin` Status Effect prevents damage from the `nemuelch:acid_burn` damage type
