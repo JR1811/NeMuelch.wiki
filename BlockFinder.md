@@ -14,4 +14,4 @@ Additionally, the user can toggle the visualizer without removing the stored cri
 
 # GameRules
 
-- `blockFinderInterval` to limit performance drawbacks, BlockFinder instances update their search results only in those specific tick interval durations. If a search result changed, a "pling" sound will be played
+- `blockFinderInterval` to limit performance drawbacks, BlockFinder instances update their search results only in those specific tick interval durations. If a search result changed, a "pling" sound will be played. If many players search in big areas at the same time, consider increasing the interval value
