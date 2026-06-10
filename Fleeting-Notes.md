@@ -1,0 +1,13 @@
+Fleeting Notes are positions in the world which contain text data which players can display if they hover over it with their crosshair. In addition, Fleeting Notes are usually capped to a specific duration until they are removed.
+
+This feature is currently used when a player leaves the world, which will leave a message behind.
+
+# Commands
+
+- `/nemuelch fleetingNote ...` manages fleeting notes
+- `/nemuelch fleetingNote create` creates a new fleeting note.
+  - `time` duration in ticks until it will be removed
+  - `distance` max distance, in which players can still see the note
+  - `maxDeviationAngle` max crosshair distance to the note point in screen space, in which players can still see the note
+  - `pos` location of the note
+  - `lines` Text which the note will display. Use `|` to separate into multiple lines
