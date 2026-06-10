@@ -6,7 +6,7 @@ Multiple Displacements can be queued up in a Sequence to move and rotate cameras
 ## Commands
 
 - `/nemuelch shake sequence` creates and manages a full sequence (multiple displacements). The Identifier (`namespace:example_name`) is used to identify and use the created sequence later on
-- `/nemuelch shake sequence edit <your:example> addDisplacement` is used to add new displacement points to already registered sequences
+- `/nemuelch shake sequence edit <your:example> addDisplacement` is used to add new displacement points to already registered sequences. You can add multiple displacements to a single sequence, it will not reset the camera inbetween them, but use the destination of the previous displacement as the start of the next one
   - `duration` is the time it takes to travel to the next displacement values
   - `finalHoldDuration` is the time it will pause until the next displacement is started or the sequence finishes
   - `easing` speed behaviour of how the camera transitions to the next displacement, similar to many other traditional animation software easing
