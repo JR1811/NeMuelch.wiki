@@ -1,5 +1,3 @@
-# Campfire / Fire Utilities
-
 NeMuelch adds multiple new features around campfires, candles, torches and fire in general.
 
 - Lit Campfires ignite sticks into torches
