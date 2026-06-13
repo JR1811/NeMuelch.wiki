@@ -17,3 +17,9 @@ This feature is currently used when a player leaves the world, which will leave 
 - `playerLeftNotes` toggles fleeting notes being left behind by leaving players
 - `playerLeftNoteDuration` duration of leaving players' fleeting notes
 - `playerLeftNoteHideName` only prints text, which tells that someone left this area, not who it was
+
+# Config Entries
+
+- `preventGeneralFleetingNotesRendering` toggles feature
+- `spriteSize` adjusts size of the rended note marker in the world (not the tooltip with text). A value of `0` disables the note marker rendering
+- `spriteColorArgb` defines in which color the note marker sprite is displayed. Use ARGB Hex codes
