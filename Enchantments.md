@@ -4,7 +4,7 @@ If not stated otherwise, Enchantments are mostly for utility and not available i
 
 ID: `nemuelch:curse_of_the_bare`
 
-An enchantment for armor slot Items, which prevents players from equipping them in their armor slots. The only way of equipping them is by using Dispenser Behaviour.
+An enchantment for armor slot Items, which prevents players from equipping them in their armor slots. The only way of equipping them is by forcing the ItemStack onto the armor slot by using Dispenser Behaviour.
 
 # Curse Of Veiling
 
