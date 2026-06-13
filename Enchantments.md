@@ -10,4 +10,4 @@ An enchantment for armor slot Items, which prevents players from equipping them 
 
 ID: `nemuelch:curse_of_veiling`
 
-An enchantment which hides all enchantment entries of the ItemStack in the tooltips. This does not apply if a player is looking at the ItemStack in creative mode or spectator mode. Any ItemStack, which is damageable, can use this enchantment (tools, weapons, armor, etc.).
+An enchantment which hides all enchantment entries of the ItemStack in the tooltips. This does not apply if a player is looking at the ItemStack in creative mode or spectator mode. Any ItemStack, which is damageable, can use this enchantment (tools, weapons, armor, etc.). This does not change the ItemStack's enchantment glint. If necessary, use the new [Item Glint Sub Command](https://github.com/JR1811/NeMuelch/wiki/Miscellaneous-Item-Commands)
