@@ -10,3 +10,4 @@ NeMuelch adds new commands to anything item-related. New sub-commands have been 
 - `dropall` specified entities drop their full inventory
 - `killaura` adds a radius around the user with a duration, where Item Entities get automatically destroyed. Additionally, an ItemStack filter can be applied to destroy only specific items. This is especially useful when working with WorldEdit
 - `cooldown` applies a cooldown on the Item, similar to when shields are disabled with axe items. This cooldown is not ItemStack-based but Item-based. Any ItemStack with the same Item shares the same cooldown. This behaviour is the same as with vanilla cooldowns
+- `veiledEnchantments` manages a newly created String NBT list, which contains possible Enchantment Identifiers. If matching enchantments are on the ItemStack, they will be hidden on the ItemStack's tooltip. The list can contain enchantments, which are not on the ItemStack yet without any problems
