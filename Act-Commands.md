@@ -11,3 +11,7 @@ Texts are displayed on top of a target player's hotbar and also in chat. In addi
 - `/act "example message" @e[type=player,distance=..6]` displays a message to all players but the range is decreased to only 6. Other entity selectors can be used as well to define a group of targets
 - `/act incognito "example message"` usable by players with permission level 2 or higher (admins, mods, ...). Behaves like the normal `/act` command, but removes the name of the sender
 - `/act-debug` usable by players with permission level 2 or higher (admins, mods, ...) to moderate `/act` messages. The user will be included as a target for sent `/act` messages
+
+# Gamerules
+
+- `actMaxSymbolLength` controls the maximum amount of characters used as text content for the act commands
