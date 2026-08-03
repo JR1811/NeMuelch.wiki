@@ -1,1 +1,0 @@
-Using the new `nemuelch/tags/mob_effect/unremovable_effects.json` tag, StatusEffects can be defined, which can only be cleared by using vanilla's StatusEffect removing / clearing commands. Milk and any other way of removing those effects will not work.
