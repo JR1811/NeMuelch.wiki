@@ -78,6 +78,10 @@ Applies a killing blow if the target is below a certain threshold of health, bas
 
 The threshold is calculated by `(amplifier + 1) * 0.01`, which ranges between `0 - 1` (0 being 0% and 1 being 100%). Keep in mind that the lowest amplifier a Status Effect could have is `0`. An Amplifier of `69` translates to a killing blow if the target is below 70% of its max health.
 
+### Related
+
+- Execution is listed as an unremovable StatusEffect (see below)
+
 ## Rebound
 
 ID: `nemuelch:rebound`
