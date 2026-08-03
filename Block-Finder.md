@@ -1,4 +1,4 @@
-BlockFinder is an admin tool that helps make hidden blocks visible. The user chooses a criterion for the block(s) they want to visualise.
+Block Finder is an admin tool that helps make hidden blocks visible. The user chooses a criterion for the block(s) they want to visualise.
 Additionally, the user can toggle the visualizer without removing the stored criterion and adjust the search radius as needed. The data for visualisation is requested by the client to the server, while the server manages the request and handles the information that the player is allowed to have.
 
 # Commands
