@@ -88,6 +88,14 @@ ID: `nemuelch:rebound`
 
 While the Status Effect is active, all damage instances on that target are being recorded and will be reapplied after the effect finishes
 
+## Regain
+
+ID: `nemuelch:regain`
+
+While active, the newest incoming damage instance on the user is being stored. The user heals by this amount when dealing damage themselves afterwards. 
+
+The amount of healing is calculated by `(amplifier + 1) * 0.01`, which can be seen as a percentage. An effect amplifier of 49 would heal the user by 50% of the stored damage instance. In addition the healed amount is capped by the amount the user was able to deal themselves to prevent healing the full percentage amount easily with only hitting with e.g. bare hands.
+
 ## Acid Burn
 
 ID: `nemuelch:acid_burn`
