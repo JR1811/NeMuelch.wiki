@@ -1,5 +1,7 @@
 New Items have been created to help out with admin work. All of those Items implement the `ThirdPersonInvisible` interface, which means that any third-person view of that ItemStack in any hand won't be displayed at all.
 
+In addition, all Items which are listed in the `nemuelch:block_third_person_rendering` behave in the same way.
+
 # Dungeon Staff of Refilling
 
 ID: `nemuelch:refiller_tool`
