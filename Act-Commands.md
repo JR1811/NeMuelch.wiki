@@ -1,5 +1,5 @@
 `/act` commands are used to show a message about a player doing something instead of using the normal chat.
-Texts are displayed on top of a target player's hotbar and also in chat. In addition, it is kept to a max range, where players outside of that won't get the message.
+Texts are displayed on top of a target player's hotbar and also in chat. In addition, it is kept to a max range in the world, where players outside of that won't get the message.
 
 # Config Entries
 
