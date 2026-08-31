@@ -7,7 +7,7 @@ With this system, explosion holes, which came from entities, are restored automa
 # GameRules
 
 - `explosionRefillerEnabled` when disabled, system doesn't schedule new entries, but still keeps working on old ones which have been scheduled already
-- `explosionRefillerTickSpeed` controls the speed of how fast blocks are placed, one after another
+- `explosionRefillerTickSpeed` controls the speed of how fast blocks are placed, one after another. A value of `0` prevents any active block restoration.
 - `explosionRefillerStartDelay` controls the delay after an entry has been scheduled, after which it will start restoring itself
 - `explosionRefillerBlockPerAction` the amount of blocks which are attempted to be placed in one step
 - `explosionRefillerBacklogEntriesSize` the safety size of the backlog. If the backlog exceeds this, it will start dropping old entries
