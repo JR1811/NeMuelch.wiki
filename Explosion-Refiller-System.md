@@ -1,8 +1,10 @@
-With this system, explosion holes, which came from entities, are restored automatically.
+With this system, explosion holes, which come from entities, are restored automatically.
 
 # Commands
 
-- `/nemuelch explosionRefiller ...` manages the backlog of stored explosion entries (clear, size, etc.)
+- `/nemuelch explosionRefiller backlog size` prints the size of queued explosion entries and their collected amount of blocks
+- `/nemuelch explosionRefiller backlog startAllNow` replaces the current queue with a new queue, where all entries have a time stored, which would start every entry at the current time. This process uses the `explosionRefillerStartDelay` and the current world time.
+- `/nemuelch explosionRefiller backlog clear` clears all stored active explosion refilling entries
 
 # GameRules
 
