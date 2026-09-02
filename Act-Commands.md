@@ -3,15 +3,18 @@ Texts are displayed on top of a target player's hotbar and also in chat. In addi
 
 # Config Entries
 
-- `actCommandMaxRange` defines the max range in which an `/act` will be shown
+- ~~`actCommandMaxRange` defines the max range in which an `/act` will be shown~~ -> moved to gamerules to allow modification at runtime
 
 # Commands
 
 - `/act "example message"` displays a message in the range defined by the default from the config entry to all surrounding players
-- `/act "example message" @e[type=player,distance=..6]` displays a message to all players but the range is decreased to only 6. Other entity selectors can be used as well to define a group of targets
+- `/act "example message" @e[type=player,distance=..6]` displays a message to all players, but the range is decreased to only 6. Other entity selectors can be used as well to define a group of targets
 - `/act incognito "example message"` usable by players with permission level 2 or higher (admins, mods, ...). Behaves like the normal `/act` command, but removes the name of the sender
 - `/act-debug` usable by players with permission level 2 or higher (admins, mods, ...) to moderate `/act` messages. The user will be included as a target for sent `/act` messages
 
+If a command block needs to print an act message, it is required to use `/act incognito ...` since it can't provide a name as a source.
+
 # Gamerules
 
-- `actMaxSymbolLength` controls the maximum amount of characters used as text content for the act commands
+- `actMaxSymbolLength` controls the maximum number of characters used as text content for the act commands
+- `actMaxDistance` controls the maximum distance at which other players will be able to read the messages
