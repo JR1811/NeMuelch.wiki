@@ -12,7 +12,7 @@ Texts are displayed on top of a target player's hotbar and also in chat. In addi
 - `/act incognito "example message"` usable by players with permission level 2 or higher (admins, mods, ...). Behaves like the normal `/act` command, but removes the name of the sender
 - `/act-debug` usable by players with permission level 2 or higher (admins, mods, ...) to moderate `/act` messages. The user will be included as a target for sent `/act` messages
 
-If a command block needs to print an act message, it is required to use `/act incognito ...` since it can't provide a name as a source.
+If a command block needs to print an act message, it is required to use `/act incognito ...` since it can't provide a name as a source. After specifying target entities, e.g. with `@e[...]` or `@a`, you can also add a source position at which the act will be broadcasted from, making it possible for command blocks to be offset from the center of the broadcast.
 
 # Gamerules
 
