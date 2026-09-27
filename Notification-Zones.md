@@ -17,4 +17,4 @@ A zone's shape is defined by multiple vertices (3D points in space), which defin
 
 # Debugging
 
-You can visually display zones, if you are added as a listener, in the <kbd>F3</kbd> + <kbd>G</kbd> debug view.
+You can visually display zones, if you are listed as a listener of that zone, in the <kbd>F3</kbd> + <kbd>G</kbd> debug view.
