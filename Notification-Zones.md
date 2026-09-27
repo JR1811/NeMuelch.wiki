@@ -14,3 +14,7 @@ A zone's shape is defined by multiple vertices (3D points in space), which defin
 # Gamerules
 
 - `notificationZoneTickSpeed` defines how often players should be checked. This process is heavily optimized with chunk bucketing, spatial indexing, and other means of caching, but if you notice performance issues, increase this value or use a value of `0` to disable this feature
+
+# Debugging
+
+You can visually display zones, if you are added as a listener, in the <kbd>F3</kbd> + <kbd>G</kbd> debug view.
