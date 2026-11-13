@@ -13,7 +13,7 @@ With this system, explosion holes, which come from entities, are restored automa
 - `explosionRefillerStartDelay` controls the delay after an entry has been scheduled, after which it will start restoring itself
 - `explosionRefillerBlockPerAction` the amount of blocks which are attempted to be placed in one step
 - `explosionRefillerBacklogEntriesSize` the safety size of the backlog. If the backlog exceeds this, it will start dropping old entries
-- `explosionRefillerNearbyPlayerDistance` controls the distance, in which a player would paus the restoration of blocks. (Paused entries dont block the full queue, they will just be re-scheduled for when they are free again)
+- `explosionRefillerNearbyPlayerDistance` controls the distance, in which a player would pause the restoration of blocks. (Paused entries dont block the full queue, they will just be re-scheduled for when they are free again)
 
 # Tags
 
